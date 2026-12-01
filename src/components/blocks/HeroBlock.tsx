@@ -8,6 +8,7 @@ import { HeroLogoAnimation } from '@/components/ui/HeroLogoAnimation'
 import { EVENT_DATE } from '@/lib/constants'
 import type { HeroBlock as HeroBlockType } from '@/sanity/types'
 import { HeroBackground } from './HeroBackground'
+import { SaveTheDate } from './SaveTheDate'
 
 const heightMap = { fullscreen: 'min-h-screen', tall: 'min-h-[80vh]', medium: 'min-h-[60vh]' }
 
@@ -86,14 +87,14 @@ export function HeroBlock({ block, videoStart }: { block: HeroBlockType; videoSt
                 priority
               />
             </motion.div>
-            <motion.p
+            <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.8 }}
-              className="text-white text-lg md:text-2xl font-medium mt-8 md:mt-12 tracking-wide"
+              className="mt-8 md:mt-12"
             >
-              {EVENT_DATE}
-            </motion.p>
+              <SaveTheDate />
+            </motion.div>
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -132,7 +133,7 @@ export function HeroBlock({ block, videoStart }: { block: HeroBlockType; videoSt
                 transition={{ duration: 0.8, delay: 0.6 }}
                 className="text-base md:text-lg text-white font-medium tracking-wide mb-10"
               >
-                {EVENT_DATE}
+                Save the date: {EVENT_DATE}
               </motion.p>
             )}
             <motion.div
