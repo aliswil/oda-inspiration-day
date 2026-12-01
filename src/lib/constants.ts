@@ -1,6 +1,7 @@
 export const SITE_NAME = 'ODA Inspiration Day'
-export const SITE_DESCRIPTION = 'Join 11,000+ members of the Nordic tech community for ODA Inspiration Day — the largest diversity in tech conference in the Nordics. We will be back end of May 2027.'
-export const EVENT_DATE = 'We will be back end of May 2027'
+export const EVENT_DATE = 'Friday 28 May 2027'
+export const EVENT_DATE_ISO = '2027-05-28'
+export const SITE_DESCRIPTION = `Join 11,000+ members of the Nordic tech community for ODA Inspiration Day — the largest diversity in tech conference in the Nordics. Save the date: ${EVENT_DATE} — more news soon.`
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://inspirationday.odanettverk.no'
 
 export const BRAND_COLORS = {
